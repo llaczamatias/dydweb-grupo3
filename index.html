@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Avengers: Endgame | Inicio</title>
+    <!-- SEO: Descripción de la página -->
+    <meta name="description" content="Página informativa sobre la película Avengers Endgame, la batalla final de Marvel Studios.">
+    
+    <!-- Favicon (ícono de la pestaña). Puedes usar cualquier emoji de momento -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦸‍♂️</text></svg>">
+
+    <!-- Fíjate que ahora la ruta del CSS incluye la carpeta css/ -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Tipografía -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/eec6957267.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="inicio">
+        <h1>Avengers: Endgame</h1>
+        <p>
+            <strong>La batalla final</strong> de los héroes más poderosos de Marvel.
+        </p>
+
+        <!-- Menú de navegación semántico -->
+        <nav>
+            <ul>
+                <!-- aria-current="page" indica a los lectores de pantalla que estamos en esta página -->
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
+                <!-- Enlace a una sección interna (ancla) -->
+                <li><a href="#datos">Datos de la peli</a></li>
+                <!-- Enlace a la segunda página que crearemos -->
+                <li><a href="pages/personajes.html">Personajes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Informacion general de la pelicula -->
+    <main>
+
+        <section id="presentacion">
+
+            <h2>Sobre la película</h2>
+
+            <img
+                src="media/imagenes/avengers-endgame.jpg"
+                alt="Póster de la película Avengers Endgame">
+
+            <p>
+                <mark>Avengers: Endgame</mark> es una película de superhéroes
+                perteneciente al Universo Cinematográfico de Marvel.
+            </p>
+
+            <p>
+                Después de los acontecimientos de Avengers: Infinity War,
+                los héroes deberán encontrar una manera de
+                <em>recuperar todo lo que perdieron</em>.
+            </p>
+
+            <p>
+                Fecha de estreno: <strong>2019</strong>
+                <br>
+                Duración: <strong>3 h 2 min</strong>
+            </p>
+
+            <p>
+                <small>
+                    Película producida por Marvel Studios.
+                </small>
+            </p>
+
+        </section>
+        
+        <hr>
+
+        <!-- Sección de Video -->
+        <section id="trailer">
+            <h2>Tráiler Oficial</h2>
+            <video controls poster="media/imagenes/avengers-equipo.jpg" width="100%">
+                <source src="media/videos/trailer.mp4" type="video/mp4">
+                Tu navegador no soporta videos.
+            </video>
+            <!-- El video es de youtube pero lo grabe yo desde mi escritorio. Lo acorte porque pesaba mucho  -->
+        </section>
+
+        <hr>
+
+        <!-- Informacion adicional de la pelicula -->
+        <section id="datos">
+
+            <h2>Datos de la película</h2>
+
+            <h3>Información</h3>
+
+            <p>
+                <strong>Director:</strong> Anthony y Joe Russo
+            </p>
+
+            <p>
+                <strong>Estudio:</strong> Marvel Studios
+            </p>
+
+            <p>
+                <strong>Universo:</strong> Marvel Cinematic Universe
+            </p>
+
+            <p>
+                <strong>Fase:</strong> 3<sup>ra</sup> fase
+            </p>
+
+            <p>
+                <del>El final de los Avengers</del>
+                <br>
+                <ins>Una nueva etapa para los héroes.</ins>
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página con un ícono de corazón de Font Awesome -->
+    <footer>
+        <p>Página creada por : Matias Llacza Misme</p>
+        <p><a href="https://www.marvel.com" target="_blank" rel="noopener">Sitio oficial de Marvel</a></p>
+    </footer>
+
+    <!-- Botón Fixed para volver arriba -->
+    <a href="#" class="btn-subir" title="Volver arriba">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+</body>
+
+</html>

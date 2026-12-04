@@ -1,0 +1,268 @@
+/* 
+Variables principales de nuestra página.
+*/
+:root {
+    --color-principal: #b71c1c;
+    --color-secundario: #212121;
+    --color-fondo: #eeeeee;
+    --color-blanco: #ffffff;
+}
+
+/* 
+Estos estilos se aplican directamente a la etiqueta body.
+*/
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-secundario);
+}
+
+/* 
+El encabezado utiliza una imagen como fondo.
+*/
+header {
+    background-image: url("../media/imagenes/avengers-logo.jpg");
+    background-size: cover;
+    background-position: center;
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 5px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+/* 
+El título principal tiene una sombra para que pueda leerse mejor sobre la imagen de fondo.
+*/
+h1 {
+    font-size: 32px; 
+    text-shadow: 3px 3px 5px #000000;
+    margin: 10px 0; 
+}
+
+
+/* 
+Los títulos secundarios utilizan el color principal de nuestra página.
+*/
+h2 {
+    color: var(--color-principal);
+}
+
+
+/* 
+Limitamos el ancho del contenido principal
+*/
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+
+/* 
+Se utiliza un fondo blanco y bordes redondeados.
+*/
+#presentacion {
+    background-color: var(--color-blanco);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+
+    /* Sombra alrededor de la tarjeta */
+    box-shadow: 0 4px 10px #999999;
+}
+
+
+/* 
+Las imágenes se adaptan al tamaño disponible.
+*/
+#presentacion img {
+    max-width: 100%;
+    width: 350px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+/* 
+Cambiamos el color de los íconos de Font Awesome.
+*/
+.personaje i {
+    color: var(--color-principal);
+}
+
+
+/* 
+Damos un diseño diferente a la sección de datos.
+*/
+#datos {
+    background-color: var(--color-blanco);
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 15px;
+}
+
+
+/* 
+El pie de página utiliza el color secundario para diferenciarlo del resto de la página.
+*/
+footer {
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+
+    text-align: center;
+
+    padding: 25px;
+    margin-top: 40px;
+}
+
+
+/* 
+El corazón del pie de página utiliza el color principal.
+*/
+footer i {
+    color: var(--color-principal);
+}
+
+.imagen-equipo {
+    display: block;
+    max-width: 100%;
+    width: 600px;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+/* Estilos para la lista del menú */
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Estilos para los enlaces */
+nav a {
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+    /* Transición suave para el hover (Requisito C parcial) */
+    transition: background-color 0.3s ease, color 0.3s ease; 
+}
+
+/* Estado Hover y Active*/
+nav a:hover, 
+nav a:active {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+/* Estilo aria-current*/
+nav a[aria-current="page"] {
+    background-color: var(--color-principal);
+    border: 2px solid var(--color-blanco);
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+/* Foco visible con teclado */
+:focus-visible {
+    outline: 3px dashed var(--color-principal);
+    outline-offset: 4px;
+}
+
+/* Boton Subir - Elemento fixed */
+.btn-subir {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    z-index: 1000;
+    
+    /* 1ra Transición y 1ra Transformación */
+    transition: transform 0.3s ease;
+}
+
+/* Transformación con :hover */
+.btn-subir:hover {
+    transform: translateY(-5px);
+}
+
+/* Uso de calc() para el ancho */
+.contenedor-personajes {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    width: calc(100% - 0px);
+}
+
+/*Contenedor relative para posicionar el absolute */
+.personaje {
+    position: relative; 
+    flex: 1;
+    background-color: var(--color-blanco);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px #aaaaaa;
+}
+
+/*Elemento absolute */
+.etiqueta-top {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: #ff9800;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    
+    opacity: 0.9;
+    transform: rotate(10deg); 
+}
+
+/* Aspect-ratio y object-fit */
+.personaje img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+    
+    filter: grayscale(80%);
+    transition: filter 0.5s ease, transform 0.5s ease;
+}
+
+/* Filtro con :hover */
+.personaje:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.05); /* Efecto zoom */
+}
+
+/* 
+Este ajuste permite que las columnas se acomoden una debajo de otra cuando la pantalla es pequeña.
+*/
+@media (max-width: 700px) {
+
+    .contenedor-personajes {
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+}
