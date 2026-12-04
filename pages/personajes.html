@@ -6,13 +6,14 @@
     <meta name="description" content="Conoce a los personajes principales de Avengers Endgame.">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦸‍♂️</text></svg>">
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/eec6957267.js" crossorigin="anonymous"></script>
 </head>
-<body>
+<body class="pagina-personajes">
 
     <!-- Header con el menu-->
     <header id="inicio">
@@ -20,6 +21,7 @@
         <nav>
             <ul>
                 <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../index.html#datos">Datos de la peli</a></li>
                 <li><a href="personajes.html" aria-current="page">Personajes</a></li>
             </ul>
         </nav>
@@ -31,30 +33,81 @@
             <h2>Personajes principales</h2>
             <img class="imagen-equipo" src="../media/imagenes/avengers-equipo.jpg" alt="Equipo de los Avengers">
 
-            <div class="contenedor-personajes">
-                <article class="personaje">
-                    <h3>Iron Man</h3>
-                    <span class="etiqueta-top">Top</span>
-                    <img src="../media/imagenes/ironman.jpg" alt="Iron Man">
-                    <p>Tony Stark es uno de los personajes principales de los Avengers.</p>
-                    <p><i class="fa-solid fa-star"></i> Héroe</p>
-                </article>
+            <div class="row g-4 mt-1">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <img class="personajes-card-img" src="../media/imagenes/ironman.jpg" alt="Iron Man">
+                        <div class="card-body">
+                            <span class="badge text-bg-warning mb-2">Top</span>
+                            <h3 class="card-title">Iron Man</h3>
+                            <p class="card-text">Tony Stark es uno de los personajes principales de los Avengers.</p>
+                            <p class="personajes-role"><i class="fa-solid fa-star"></i> Héroe</p>
+                            <a class="btn btn-primary" href="#datos-personajes">Ver ficha</a>
+                        </div>
+                    </article>
+                </div>
 
-                <article class="personaje">
-                    <h3>Capitán América</h3>
-                    <span class="etiqueta-top">Top</span>
-                    <img src="../media/imagenes/capitanamerica.jpg" alt="Capitán América">
-                    <p>Steve Rogers es el líder de los Avengers y utiliza su famoso escudo.</p>
-                    <p><i class="fa-solid fa-shield"></i> Líder</p>
-                </article>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <img class="personajes-card-img" src="../media/imagenes/capitanamerica.jpg" alt="Capitán América">
+                        <div class="card-body">
+                            <span class="badge text-bg-warning mb-2">Top</span>
+                            <h3 class="card-title">Capitán América</h3>
+                            <p class="card-text">Steve Rogers es el líder de los Avengers y utiliza su famoso escudo.</p>
+                            <p class="personajes-role"><i class="fa-solid fa-shield"></i> Líder</p>
+                            <a class="btn btn-outline-danger" href="#datos-personajes">Ver ficha</a>
+                        </div>
+                    </article>
+                </div>
 
-                <article class="personaje">
-                    <h3>Thor</h3>
-                    <span class="etiqueta-top">Top</span>
-                    <img src="../media/imagenes/thor.jpg" alt="Thor">
-                    <p>Thor es el dios del trueno y uno de los héroes más poderosos del equipo.</p>
-                    <p><i class="fa-solid fa-bolt"></i> Poderoso</p>
-                </article>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <img class="personajes-card-img" src="../media/imagenes/thor.jpg" alt="Thor">
+                        <div class="card-body">
+                            <span class="badge text-bg-warning mb-2">Top</span>
+                            <h3 class="card-title">Thor</h3>
+                            <p class="card-text">Thor es el dios del trueno y uno de los héroes más poderosos del equipo.</p>
+                            <p class="personajes-role"><i class="fa-solid fa-bolt"></i> Poderoso</p>
+                            <a class="btn btn-primary" href="#datos-personajes">Ver ficha</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="datos-personajes" class="mt-5">
+            <h2>Datos de los personajes</h2>
+            <div class="table-responsive">
+                <table class="table table-striped table-hover align-middle">
+                    <thead>
+                        <tr>
+                            <th scope="col">Personaje</th>
+                            <th scope="col">Identidad</th>
+                            <th scope="col">Rol o habilidad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Iron Man</th>
+                            <td>Tony Stark</td>
+                            <td>Ingeniero y estratega</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Capitán América</th>
+                            <td>Steve Rogers</td>
+                            <td>Líder y experto en combate</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Thor</th>
+                            <td>Thor Odinson</td>
+                            <td>Dios del trueno</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+                <a class="btn btn-outline-danger" href="../index.html">Ir al inicio</a>
+                <button class="btn btn-secondary" type="button" disabled>Más fichas próximamente</button>
             </div>
         </section>
     </main>
@@ -70,5 +123,6 @@
         <i class="fa-solid fa-arrow-up"></i>
     </a>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 </body>
 </html>
