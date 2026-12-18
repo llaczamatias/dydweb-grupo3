@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avengers: Endgame | Curiosidades</title>
+    <meta name="description" content="Curiosidades, producción y taquilla de Avengers Endgame.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦸‍♂️</text></svg>">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/eec6957267.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <header id="inicio">
+        <h1>Curiosidades</h1>
+        <nav class="navbar navbar-expand-md navbar-dark">
+            <div class="container-fluid">
+                <button class="navbar-toggler mx-auto" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav mx-auto mb-2 mb-md-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="personajes.html">Personajes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="curiosidades.html" aria-current="page">Curiosidades</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-4">
+        <div class="row g-4 align-items-start">
+
+            <!-- Componente 4: Acordeón -->
+            <section class="col-12 col-lg-6">
+                <div class="bloque-blanco h-100">
+                    <h2 class="mb-3">Datos extras</h2>
+                    <div class="accordion" id="acordeonCuriosidades">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#dato1" aria-expanded="true" aria-controls="dato1">
+                                    Duración de la película
+                                </button>
+                            </h3>
+                            <div id="dato1" class="accordion-collapse collapse show" data-bs-parent="#acordeonCuriosidades">
+                                <div class="accordion-body">
+                                    Endgame dura 181 minutos. Es una de las películas más largas del Universo Cinematográfico de Marvel.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#dato2" aria-expanded="false" aria-controls="dato2">
+                                    El chasquido de Thanos
+                                </button>
+                            </h3>
+                            <div id="dato2" class="accordion-collapse collapse" data-bs-parent="#acordeonCuriosidades">
+                                <div class="accordion-body">
+                                    La historia continúa después de Infinity War, cuando Thanos elimina a la mitad de la vida del universo.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#dato3" aria-expanded="false" aria-controls="dato3">
+                                    Viaje en el tiempo
+                                </button>
+                            </h3>
+                            <div id="dato3" class="accordion-collapse collapse" data-bs-parent="#acordeonCuriosidades">
+                                <div class="accordion-body">
+                                    Los héroes usan el viaje en el tiempo para reunir las Gemas del Infinito y revertir el chasquido.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Componente 5: Tabs -->
+            <section class="col-12 col-lg-6">
+                <div class="bloque-blanco h-100">
+                    <h2 class="mb-3">Más información</h2>
+                    <ul class="nav nav-tabs" id="tabsCuriosidades" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="tab-taquilla" data-bs-toggle="tab" data-bs-target="#panel-taquilla" type="button" role="tab" aria-controls="panel-taquilla" aria-selected="true">Taquilla</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="tab-produccion" data-bs-toggle="tab" data-bs-target="#panel-produccion" type="button" role="tab" aria-controls="panel-produccion" aria-selected="false">Producción</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="tab-curiosidad" data-bs-toggle="tab" data-bs-target="#panel-curiosidad" type="button" role="tab" aria-controls="panel-curiosidad" aria-selected="false">Dato</button>
+                        </li>
+                    </ul>
+                    <div class="tab-content pt-3" id="contenidoTabs">
+                        <div class="tab-pane fade show active" id="panel-taquilla" role="tabpanel" aria-labelledby="tab-taquilla">
+                            <p class="mb-0">Endgame recaudó más de 2.700 millones de dólares en todo el mundo y se convirtió en una de las películas más taquilleras de la historia.</p>
+                        </div>
+                        <div class="tab-pane fade" id="panel-produccion" role="tabpanel" aria-labelledby="tab-produccion">
+                            <p class="mb-0">Fue dirigida por Anthony y Joe Russo, y producida por Marvel Studios. Se filmó al mismo tiempo que Infinity War.</p>
+                        </div>
+                        <div class="tab-pane fade" id="panel-curiosidad" role="tabpanel" aria-labelledby="tab-curiosidad">
+                            <p class="mb-0">En el final aparecen varios héroes de películas anteriores, en una de las batallas más grandes del MCU.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p class="mb-2">Página creada por : Matias Llacza Misme</p>
+            <p class="mb-0"><a href="https://www.marvel.com" target="_blank" rel="noopener">Sitio oficial de Marvel</a></p>
+        </div>
+    </footer>
+
+    <a href="#" class="btn-subir" title="Volver arriba">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

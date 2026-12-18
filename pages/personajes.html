@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Avengers: Endgame | Personajes</title>
     <meta name="description" content="Conoce a los personajes principales de Avengers Endgame.">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦸‍♂️</text></svg>">
@@ -18,21 +19,38 @@
     <!-- Header con el menu-->
     <header id="inicio">
         <h1>Personajes</h1>
-        <nav>
-            <ul>
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="../index.html#datos">Datos de la peli</a></li>
-                <li><a href="personajes.html" aria-current="page">Personajes</a></li>
-            </ul>
+        <nav class="navbar navbar-expand-md navbar-dark">
+            <div class="container-fluid">
+                <button class="navbar-toggler mx-auto" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav mx-auto mb-2 mb-md-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="personajes.html" aria-current="page">Personajes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="curiosidades.html">Curiosidades</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
 
-    <main>
+    <main class="container my-4">
     <!-- Seccion de personajes-->
         <section id="personajes">
-            <h2>Personajes principales</h2>
+            <h2 class="text-center mb-3">Personajes principales</h2>
             <img class="imagen-equipo" src="../media/imagenes/avengers-equipo.jpg" alt="Equipo de los Avengers">
 
+            <!-- Componente 2: Cards + grilla col-12 / col-md-6 / col-lg-4 -->
             <div class="row g-4 mt-1">
                 <div class="col-12 col-md-6 col-lg-4">
                     <article class="card h-100">
@@ -76,7 +94,8 @@
         </section>
 
         <section id="datos-personajes" class="mt-5">
-            <h2>Datos de los personajes</h2>
+            <h2 class="mb-3">Datos de los personajes</h2>
+            <!-- Componente 3: Tabla responsive -->
             <div class="table-responsive">
                 <table class="table table-striped table-hover align-middle">
                     <thead>
@@ -105,7 +124,7 @@
                     </tbody>
                 </table>
             </div>
-            <div class="d-flex flex-wrap gap-2">
+            <div class="d-flex flex-wrap gap-2 justify-content-start">
                 <a class="btn btn-outline-danger" href="../index.html">Ir al inicio</a>
                 <button class="btn btn-secondary" type="button" disabled>Más fichas próximamente</button>
             </div>
@@ -114,8 +133,10 @@
 
     <!-- Pie de Pagina-->
     <footer>
-        <p>Página creada por : Matias Llacza Misme</p>
-        <p><a href="https://www.marvel.com" target="_blank" rel="noopener">Sitio oficial de Marvel</a></p>
+        <div class="container">
+            <p class="mb-2">Página creada por : Matias Llacza Misme</p>
+            <p class="mb-0"><a href="https://www.marvel.com" target="_blank" rel="noopener">Sitio oficial de Marvel</a></p>
+        </div>
     </footer>
 
     <!-- Botón Fixed para volver arriba -->

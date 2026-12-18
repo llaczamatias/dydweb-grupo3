@@ -15,3 +15,25 @@ $(document).ready(function () {
         });
     });
 });
+
+document.addEventListener("DOMContentLoaded", function () {
+    const formContacto = document.getElementById("form-contacto");
+
+    if (!formContacto) {
+        return;
+    }
+
+    formContacto.addEventListener("submit", function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+
+        if (formContacto.checkValidity()) {
+            const modal = new bootstrap.Modal(document.getElementById("modalEnviado"));
+            modal.show();
+            formContacto.reset();
+            formContacto.classList.remove("was-validated");
+        } else {
+            formContacto.classList.add("was-validated");
+        }
+    });
+});

@@ -54,25 +54,25 @@ h2 {
 
 
 /* 
-Limitamos el ancho del contenido principal
+El contenido principal lo controla Bootstrap con .container
 */
 main {
-    max-width: 1000px;
-    margin: 30px auto;
-    padding: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
 }
 
 
 /* 
 Se utiliza un fondo blanco y bordes redondeados.
 */
-#presentacion {
+#presentacion,
+#trailer,
+#datos,
+.bloque-blanco {
     background-color: var(--color-blanco);
     padding: 25px;
     margin-bottom: 30px;
     border-radius: 15px;
-
-    /* Sombra alrededor de la tarjeta */
     box-shadow: 0 4px 10px #999999;
 }
 
@@ -109,6 +109,14 @@ Las imágenes se adaptan al tamaño disponible.
     border-radius: 12px;
 }
 
+.carousel-img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
 /* 
 Cambiamos el color de los íconos de Font Awesome.
 */
@@ -118,29 +126,25 @@ Cambiamos el color de los íconos de Font Awesome.
 
 
 /* 
-Damos un diseño diferente a la sección de datos.
-*/
-#datos {
-    background-color: var(--color-blanco);
-    padding: 25px;
-    margin-top: 30px;
-    border-radius: 15px;
-}
-
-
-/* 
 El pie de página utiliza el color secundario para diferenciarlo del resto de la página.
 */
 footer {
     background-color: var(--color-secundario);
     color: var(--color-blanco);
-
     text-align: center;
-
     padding: 25px;
     margin-top: 40px;
 }
 
+
+footer a {
+    color: var(--color-blanco);
+    text-decoration: underline;
+}
+
+footer a:hover {
+    color: #ffcdd2;
+}
 
 /* 
 El corazón del pie de página utiliza el color principal.
@@ -157,39 +161,39 @@ footer i {
     border-radius: 12px;
 }
 
-/* Estilos para la lista del menú */
-nav ul {
-    list-style: none;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    margin-top: 20px;
+/* Menú Bootstrap: hamburger en celular, links en fila desde tablet */
+.navbar {
+    --bs-navbar-padding-y: 0.4rem;
 }
 
-/* Estilos para los enlaces */
-nav a {
+.navbar.navbar-dark .navbar-nav .nav-link {
     color: var(--color-blanco);
-    text-decoration: none;
     font-weight: bold;
     padding: 10px 15px;
+    margin: 4px;
     background-color: rgba(0, 0, 0, 0.5);
     border-radius: 5px;
-    /* Transición suave para el hover (Requisito C parcial) */
-    transition: background-color 0.3s ease, color 0.3s ease; 
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-/* Estado Hover y Active*/
-nav a:hover, 
-nav a:active {
+.navbar.navbar-dark .navbar-nav .nav-link:hover,
+.navbar.navbar-dark .navbar-nav .nav-link:focus,
+.navbar.navbar-dark .navbar-nav .nav-link.active,
+.navbar.navbar-dark .navbar-nav .nav-link[aria-current="page"] {
     background-color: var(--color-principal);
     color: var(--color-blanco);
 }
 
-/* Estilo aria-current*/
-nav a[aria-current="page"] {
-    background-color: var(--color-principal);
+.navbar.navbar-dark .navbar-nav .nav-link[aria-current="page"] {
     border: 2px solid var(--color-blanco);
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.75);
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 0.15rem rgba(255, 255, 255, 0.4);
 }
 
 html {
@@ -222,6 +226,7 @@ html {
 /* Transformación con :hover */
 .btn-subir:hover {
     transform: translateY(-5px);
+    color: var(--color-blanco);
 }
 
 .pagina-personajes .personajes-card-img {
@@ -242,12 +247,28 @@ html {
     margin-bottom: 1rem;
 }
 
+.btn-principal {
+    background-color: var(--color-principal);
+    border-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+.btn-principal:hover {
+    background-color: #8e1717;
+    border-color: #8e1717;
+    color: var(--color-blanco);
+}
+
 /* 
 Este ajuste permite que las columnas se acomoden una debajo de otra cuando la pantalla es pequeña.
 */
 @media (max-width: 700px) {
 
     h1 {
-        font-size: 35px;
+        font-size: 28px;
+    }
+
+    .carousel-img {
+        height: 200px;
     }
 }
